@@ -1,0 +1,8 @@
+This is the project based on the student performance so these ML project required are following
+
+* pandas
+* NumPy
+* Scikitlearn
+* seaborn
+* matplotlib
+* pickle
